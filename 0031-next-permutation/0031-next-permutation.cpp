@@ -25,6 +25,7 @@ public:
             }
         }
 
+        // reverse the elements next to pivot in increasing order for next permutation
         int i = pivot + 1;
         int j = n - 1;
         while (i <= j) {
