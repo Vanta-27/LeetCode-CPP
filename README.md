@@ -64,6 +64,7 @@ Leet Code CPP Solved Problem List.
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Vanta-27/LeetCode-CPP/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Vanta-27/LeetCode-CPP/tree/master/0050-powx-n) |
 ## Recursion
 |  |
