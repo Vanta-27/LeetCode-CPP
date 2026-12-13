@@ -1,32 +1,36 @@
 class Solution {
+
 public:
-    bool isFreqMatched(int freq[], int winFreq[]) {
+    int countS1[26] = {0};
+    int countWindow[26] = {0};
+
+    bool equal() {
         for (int i = 0; i < 26; i++) {
-            if (freq[i] != winFreq[i])
+            if (countS1[i] != countWindow[i])
                 return false;
         }
         return true;
     }
-
     bool checkInclusion(string s1, string s2) {
-        int freq[26] = {0};
-        int n1 = s1.length(), n2 = s2.length();
-        for (int i = 0; i < n1; i++)
-            freq[s1[i] - 'a']++;
 
-        int winSize = n1;
-        for (int i = 0; i < n2; i++) {
-            int winIdx = 0, idx = i;
-            int winFreq[26] = {0};
+        for (char c : s1) {
+            countS1[c - 'a']++;
+        }
 
-            while (winIdx < winSize && idx < n2) {
-                winFreq[s2[idx] - 'a']++;
-                idx++;
-                winIdx++;
-            }
+        int r = 0;
+        for (; r < min(s1.size(), s2.size()); r++) {
+            countWindow[s2[r] - 'a']++;
+        }
 
-            if (isFreqMatched(freq, winFreq))
+        if (equal())
+            return true;
+
+        for (; r < s2.size(); r++) {
+            countWindow[s2[r] - 'a']++;
+            countWindow[s2[r - s1.size()] - 'a']--;
+            if (equal()) {
                 return true;
+            }
         }
         return false;
     }
