@@ -10,16 +10,16 @@ public:
 
     bool checkInclusion(string s1, string s2) {
         int freq[26] = {0};
-
-        for (int i = 0; i < s1.length(); i++)
+        int n1 = s1.length(), n2 = s2.length();
+        for (int i = 0; i < n1; i++)
             freq[s1[i] - 'a']++;
 
-        int winSize = s1.length();
-        for (int i = 0; i < s2.length(); i++) {
+        int winSize = n1;
+        for (int i = 0; i < n2; i++) {
             int winIdx = 0, idx = i;
             int winFreq[26] = {0};
 
-            while (winIdx < winSize && idx < s2.length()) {
+            while (winIdx < winSize && idx < n2) {
                 winFreq[s2[idx] - 'a']++;
                 idx++;
                 winIdx++;
