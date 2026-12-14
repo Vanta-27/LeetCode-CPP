@@ -38,10 +38,8 @@ public:
             
             
         }
-            // remove the 0th index space because of [" " + word;]
-            answer.erase(0,1);
             
-            // return answer
-            return answer;
+            // because of space in 0th index we return the substring of  [answer] starting from index 1
+            return answer.substr(1);
     }
 };
