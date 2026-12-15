@@ -73,6 +73,7 @@ Leet Code CPP Solved Problem List.
 ## Math
 |  |
 | ------- |
+| [0007-reverse-integer](https://github.com/Vanta-27/LeetCode-CPP/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Vanta-27/LeetCode-CPP/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Vanta-27/LeetCode-CPP/tree/master/0050-powx-n) |
 | [0204-count-primes](https://github.com/Vanta-27/LeetCode-CPP/tree/master/0204-count-primes) |
